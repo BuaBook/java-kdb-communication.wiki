@@ -1,8 +1,6 @@
 # User Guide
 
-The wiki section of this repository provides details of the classes that are available library. Complete Javadoc can also be found here (LINK).
-
-## Features
+The wiki section of this repository provides details of the classes that are available library. Complete Javadoc can also be found [here](https://buabook.github.io/javadoc/java-kdb-communication/).
 
 The list below gives the packages provided by this library along with the functionality:
 
