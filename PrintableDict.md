@@ -20,7 +20,7 @@ public Dict newDict() {
 }
 ```
 
-There is also a new constructor `PrintableDict(Dict)` which convert a standard `Dict`:
+There is also a new constructor `PrintableDict(Dict)` which converts a standard `Dict`:
 
 ```java
 public Dict newPrintableFromDict() {
