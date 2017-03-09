@@ -5,8 +5,9 @@ The wiki section of this repository provides details of the classes that are ava
 The list below gives the packages provided by this library along with the functionality:
 
 * `com.buabook.kdb.connection`: Connection definition and management
-* `com.buabook.kdb.consumer`: Real-time streaming data consumer (generally from tickerplant)
-* `com.buabook.kdb.data`:
+* `com.buabook.kdb.consumer`
+    * [KdbConsumer / KdbConsumerThread](https://github.com/BuaBook/java-kdb-communication/wiki/KdbConsumer): Real-time streaming data consumer (generally from tickerplant)
+* `com.buabook.kdb.data`
     * [KdbDict](https://github.com/BuaBook/java-kdb-communication/wiki/KdbDict): Java friendly `Dict`
     * [PrintableDict](https://github.com/BuaBook/java-kdb-communication/wiki/PrintableDict): Replacement for `Dict` with `toString` and `getSize` support
     * [KdbTable](https://github.com/BuaBook/java-kdb-communication/wiki/KdbTable): Java friendly `Flip`
