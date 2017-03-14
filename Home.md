@@ -18,7 +18,8 @@ The list below gives the packages provided by this library along with the functi
 * `com.buabook.kdb.publisher`:
     * [KdbPublisher / KdbPublisherThread](https://github.com/BuaBook/java-kdb-communication/wiki/KdbPublisher): Data publisher (generally to TickerPlant)
     * [KdbPublisherManager](https://github.com/BuaBook/java-kdb-communication/wiki/KdbPublisherManager): Multiple publisher manager
-* `com.buabook.kdb.query`: Synchronous and asynchronous querying
+* `com.buabook.kdb.query`:
+    * [KdbSyncQuery / KdbAsyncQuery](https://github.com/BuaBook/java-kdb-communication/wiki/KdbQuery): Synchronous and asynchronous querying
 * `com.buabook.kdb`:
     * [Converters](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Converters.html): Java to kdb object converters
     * [Dicts](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Dicts.html): `Dict` helpers
