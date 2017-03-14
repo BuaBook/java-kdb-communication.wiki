@@ -4,7 +4,9 @@ The wiki section of this repository provides details of the classes that are ava
 
 The list below gives the packages provided by this library along with the functionality:
 
-* `com.buabook.kdb.connection`: Connection definition and management
+* `com.buabook.kdb.connection`:
+    * [KdbProcess](https://github.com/BuaBook/java-kdb-communication/wiki/KdbProcess): Connection definition (with username and password support)
+    * [KdbConnection](https://github.com/BuaBook/java-kdb-communication/wiki/KdbConnection): A kdb connection with reconnect support
 * `com.buabook.kdb.consumer`
     * [KdbConsumer / KdbConsumerThread](https://github.com/BuaBook/java-kdb-communication/wiki/KdbConsumer): Real-time streaming data consumer (generally from tickerplant)
 * `com.buabook.kdb.data`
