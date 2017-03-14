@@ -15,7 +15,9 @@ The list below gives the packages provided by this library along with the functi
     * [KdbTable](https://github.com/BuaBook/java-kdb-communication/wiki/KdbTable): Java friendly `Flip`
 * `com.buabook.kdb.exceptions`: Custom exceptions thrown from other classes within this library
 * `com.buabook.kdb.interfaces`: Interfaces that are used to integrate with other classes within this library
-* `com.buabook.kdb.publisher`: Data publisher (generally to tickerplant)
+* `com.buabook.kdb.publisher`:
+    * [KdbPublisher / KdbPublisherThread](https://github.com/BuaBook/java-kdb-communication/wiki/KdbPublisher): Data publisher (generally to TickerPlant)
+    * [KdbPublisherManager](https://github.com/BuaBook/java-kdb-communication/wiki/KdbPublisherManager): Multiple publisher manager
 * `com.buabook.kdb.query`: Synchronous and asynchronous querying
 * `com.buabook.kdb`:
     * [Converters](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Converters.html): Java to kdb object converters
