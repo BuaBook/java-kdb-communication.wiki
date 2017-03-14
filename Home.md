@@ -17,4 +17,8 @@ The list below gives the packages provided by this library along with the functi
 * `com.buabook.kdb.interfaces`: Interfaces that are used to integrate with other classes within this library
 * `com.buabook.kdb.publisher`: Data publisher (generally to tickerplant)
 * `com.buabook.kdb.query`: Synchronous and asynchronous querying
-* `com.buabook.kdb`: Conversion and other helper classes
+* `com.buabook.kdb`:
+    * [Converters](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Converters.html): Java to kdb object converters
+    * [Dicts](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Dicts.html): `Dict` helpers
+    * [Flips](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Flips.html): `Flip` helpers
+    * [Types](https://buabook.github.io/javadoc/java-kdb-communication/com/buabook/kdb/Types.html): Java to kdb type mappings
